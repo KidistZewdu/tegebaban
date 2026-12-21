@@ -1,0 +1,313 @@
+.customForm {
+  max-width: 960px;
+  overflow-wrap: anywhere;
+}
+.req h2 {
+  white-space: pre-line;
+}
+.modelSwitch {
+  display: flex;
+  gap: 6px;
+  padding: 5px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  border-radius: 15px;
+}
+.modelSwitch button,
+.stateSwitch button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.3;
+  gap: 9px;
+  padding: 11px 9px;
+  border-radius: 11px;
+  font-size: 14px;
+  color: var(--body);
+}
+.modelSwitch button[aria-pressed='true'] {
+  background: var(--paper);
+  box-shadow: 0 2px 8px #28224414;
+  color: var(--accent);
+}
+.modelIntro,
+.modelRules,
+.modelPreview {
+  display: grid;
+  gap: 12px;
+}
+.modelIntro textarea {
+  line-height: 1.65;
+}
+.modelIntro small {
+  margin: 0;
+}
+.modelIntro small b {
+  color: var(--body);
+}
+.draftNote,
+.modelConfirm {
+  padding: 14px 16px;
+  border-radius: 12px;
+  color: var(--body);
+  background: var(--lav);
+}
+.draftNote b {
+  color: var(--accent);
+}
+.modelConfirm {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 560;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.modelConfirm.checked {
+  background: var(--mint);
+  color: var(--green);
+}
+.modelConfirm input {
+  height: 17px;
+  width: 17px;
+  flex: none;
+}
+.modelInputs {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: start;
+  gap: 18px;
+}
+.modelInputs section,
+.ruleInputs article {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  border: 1px solid var(--line);
+  padding: 16px;
+  border-radius: 15px;
+}
+.modelInputs h3 small {
+  display: inline;
+  margin-left: 6px;
+  font-weight: 500;
+}
+.modelInputs .link,
+.modelRules .link,
+.modelPreview .link {
+  font-size: 13px;
+  gap: 5px;
+}
+.stateInput,
+.eventInput,
+.ruleHead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.stateInput > span,
+.ruleHead > span,
+.stateSwitch span {
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--lav);
+  color: var(--accent);
+  border-radius: 8px;
+  flex: none;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+}
+.stateInput > svg {
+  color: var(--accent);
+  margin-inline: 3px;
+}
+.customForm .removeItem {
+  height: 24px;
+  width: 24px;
+  background: var(--soft);
+  border-radius: 50%;
+  color: var(--faint);
+  padding: 0;
+  flex-shrink: 0;
+}
+.customForm .removeItem:hover {
+  background: var(--rose);
+  color: var(--red);
+}
+.customForm :is(.stateInput, .eventInput, .ruleHead) input {
+  padding: 9px 10px;
+  font-size: 13px;
+}
+.modelRules {
+  border-top: 1px solid var(--line);
+  padding-top: 21px;
+}
+.modelRules p {
+  font-size: 13px;
+}
+.stateSwitch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.stateSwitch button {
+  flex: 0 1 auto;
+  background: var(--soft);
+  padding: 8px 12px;
+  font-size: 13px;
+  gap: 7px;
+}
+.stateSwitch button[aria-pressed='true'] {
+  background: var(--purple);
+  color: white;
+}
+.stateSwitch button[aria-pressed='true'] span {
+  background: #ffffff26;
+  color: white;
+}
+.modelRules i {
+  background: #ffb831;
+  border-radius: 50%;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: none;
+}
+.ruleInputs,
+.previewResults {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.ruleInputs article {
+  background: var(--pale);
+  gap: 13px;
+}
+.ruleInputs article:nth-child(2n) .ruleHead > span {
+  color: var(--green);
+  background: var(--mint);
+}
+.ruleInputs .ruleHead input {
+  font-weight: 700;
+}
+.cell {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.cell i {
+  margin-left: 3px;
+}
+.cell select {
+  width: 100%;
+  background-color: var(--mint);
+  color: var(--green);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.cell option {
+  color: var(--ink);
+  background: var(--paper);
+}
+.cell select.blockEvent {
+  background: var(--rose);
+  color: var(--red);
+}
+.modelPreview {
+  background: linear-gradient(128deg, var(--lav), var(--pale) 55%, var(--mint));
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid var(--line);
+}
+.modelPreview h3 svg {
+  color: var(--accent);
+}
+.modelPreview .btn {
+  font-size: 13px;
+  min-height: 36px;
+  padding: 8px 12px;
+}
+.stepsLine {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 14px;
+}
+.previewResults > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 9px;
+  background: var(--paper);
+  padding: 14px;
+  border-radius: 12px;
+}
+.previewResults small {
+  grid-column: 1/-1;
+  margin: 0;
+}
+.previewResults .pill {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 1080px) {
+  .modelInputs {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 690px) {
+  .ruleInputs,
+  .previewResults {
+    grid-template-columns: 1fr;
+  }
+  .modelInputs section,
+  .ruleInputs article,
+  .modelPreview {
+    padding: 12px;
+  }
+  .modelSwitch button {
+    font-size: 12px;
+    padding: 8px 3px;
+    gap: 5px;
+    flex-direction: column;
+  }
+  .stateSwitch button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .stateInput > span,
+  .ruleHead > span,
+  .stateSwitch span {
+    height: 22px;
+    width: 22px;
+  }
+  .customForm .modelIntro small b {
+    display: block;
+    margin-top: 4px;
+  }
+  .eventInput {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 5px;
+  }
+  .eventInput input {
+    grid-column: 1;
+  }
+  .eventInput button {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .eventInput + .eventInput {
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+  }
+  .previewResults > div {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "tegebaban",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"tsx watch apps/api/index.ts\" \"vite\"",
+    "dev:web": "vite",
+    "dev:api": "tsx watch apps/api/index.ts",
+    "start": "tsx apps/api/index.ts",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "build:demo": "vite build --config vite.demo.config.ts",
+    "preview:demo": "vite preview --config vite.demo.config.ts",
+    "test:demo": "node --import tsx tests/demo.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "db:migrate": "tsx apps/api/index.ts --migrate",
+    "db:seed": "tsx apps/api/index.ts --seed",
+    "preview:check": "tsx tests/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@fontsource/noto-sans-ethiopic": "^5.2.0",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "docx": "^9.5.0",
+    "dotenv": "^17.2.0",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "lucide-react": "^0.562.0",
+    "pdfkit": "^0.17.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tsx": "^4.20.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/cookie-parser": "^1.4.9",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.10.0",
+    "@types/pdfkit": "^0.17.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/supertest": "^6.0.3",
+    "@vitejs/plugin-react": "^5.1.0",
+    "concurrently": "^9.2.0",
+    "prettier": "^3.7.0",
+    "supertest": "^7.1.4",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.0"
+  }
+}

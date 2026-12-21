@@ -1,0 +1,13 @@
+node_modules
+.cache
+dist
+apps/web/dist
+apps/demo/dist
+apps/demo/public
+database/*.sqlite*
+database/*.db*
+.env*
+.git
+test-results
+playwright-report
+*.log

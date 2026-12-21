@@ -1,0 +1,13 @@
+services:
+  tegebaban:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "127.0.0.1:4180:4180"
+    environment:
+      OPENAI_ENABLED: "false"
+    volumes:
+      - localdata:/var/lib/tegebaban
+volumes:
+  localdata:
